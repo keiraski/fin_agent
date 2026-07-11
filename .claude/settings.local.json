@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(python3 -c \"import langchain; print\\(langchain.__file__\\)\")"
-    ]
-  }
-}
