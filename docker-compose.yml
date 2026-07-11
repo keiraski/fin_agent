@@ -1,0 +1,10 @@
+services:
+  finance-agent:
+    build: .
+    env_file: .env
+    environment:
+      # Вопрос по умолчанию для режима `docker compose up`.
+      # Переопределяется переменной QUESTION в .env которая имеет приоритет.
+      QUESTION: ${QUESTION:-Сколько я потрачу в ближайшие 30 дней? Покажи итог в рублях.}
+    stdin_open: true
+    tty: true

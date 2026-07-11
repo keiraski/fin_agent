@@ -1,0 +1,128 @@
+[
+  {
+    "id": "a1b2c3d4-0001-4a1b-9c01-000000000001",
+    "title": "Netflix",
+    "amount": 9.99,
+    "currency": "USD",
+    "category": "subscription",
+    "next_payment_date": "2026-07-14",
+    "status": "active"
+  },
+  {
+    "id": "a1b2c3d4-0002-4a1b-9c01-000000000002",
+    "title": "Spotify Premium",
+    "amount": 10.99,
+    "currency": "EUR",
+    "category": "subscription",
+    "next_payment_date": "2026-07-18",
+    "status": "active"
+  },
+  {
+    "id": "a1b2c3d4-0003-4a1b-9c01-000000000003",
+    "title": "Яндекс Плюс",
+    "amount": 399.0,
+    "currency": "RUB",
+    "category": "subscription",
+    "next_payment_date": "2026-07-13",
+    "status": "active"
+  },
+  {
+    "id": "a1b2c3d4-0004-4a1b-9c01-000000000004",
+    "title": "Аренда квартиры",
+    "amount": 45000.0,
+    "currency": "RUB",
+    "category": "housing",
+    "next_payment_date": "2026-08-01",
+    "status": "active"
+  },
+  {
+    "id": "a1b2c3d4-0005-4a1b-9c01-000000000005",
+    "title": "Интернет (провайдер)",
+    "amount": 900.0,
+    "currency": "RUB",
+    "category": "utilities",
+    "next_payment_date": "2026-07-20",
+    "status": "active"
+  },
+  {
+    "id": "a1b2c3d4-0006-4a1b-9c01-000000000006",
+    "title": "Мобильная связь",
+    "amount": 650.0,
+    "currency": "RUB",
+    "category": "utilities",
+    "next_payment_date": "2026-07-25",
+    "status": "active"
+  },
+  {
+    "id": "a1b2c3d4-0007-4a1b-9c01-000000000007",
+    "title": "Adobe Creative Cloud",
+    "amount": 54.99,
+    "currency": "USD",
+    "category": "subscription",
+    "next_payment_date": "2026-07-28",
+    "status": "active"
+  },
+  {
+    "id": "a1b2c3d4-0008-4a1b-9c01-000000000008",
+    "title": "Coursera Plus",
+    "amount": 49.0,
+    "currency": "USD",
+    "category": "education",
+    "next_payment_date": "2026-08-05",
+    "status": "active"
+  },
+  {
+    "id": "a1b2c3d4-0009-4a1b-9c01-000000000009",
+    "title": "Каршеринг (подписка)",
+    "amount": 25.0,
+    "currency": "EUR",
+    "category": "transport",
+    "next_payment_date": "2026-07-16",
+    "status": "paused"
+  },
+  {
+    "id": "a1b2c3d4-0010-4a1b-9c01-000000000010",
+    "title": "КАСКО (ежемесячный платёж)",
+    "amount": 3500.0,
+    "currency": "RUB",
+    "category": "insurance",
+    "next_payment_date": "2026-08-03",
+    "status": "active"
+  },
+  {
+    "id": "a1b2c3d4-0011-4a1b-9c01-000000000011",
+    "title": "VPS-хостинг",
+    "amount": 12.0,
+    "currency": "EUR",
+    "category": "subscription",
+    "next_payment_date": "2026-07-15",
+    "status": "active"
+  },
+  {
+    "id": "a1b2c3d4-0012-4a1b-9c01-000000000012",
+    "title": "PlayStation Plus",
+    "amount": 8.99,
+    "currency": "GBP",
+    "category": "entertainment",
+    "next_payment_date": "2026-07-22",
+    "status": "active"
+  },
+  {
+    "id": "a1b2c3d4-0013-4a1b-9c01-000000000013",
+    "title": "Nintendo Switch Online",
+    "amount": 2400.0,
+    "currency": "JPY",
+    "category": "entertainment",
+    "next_payment_date": "2026-09-01",
+    "status": "cancelled"
+  },
+  {
+    "id": "a1b2c3d4-0014-4a1b-9c01-000000000014",
+    "title": "Фитнес-клуб",
+    "amount": 2990.0,
+    "currency": "RUB",
+    "category": "health",
+    "next_payment_date": "2026-07-30",
+    "status": "active"
+  }
+]
