@@ -28,27 +28,28 @@ nano .env
 ### Запуск одной командой
 
 ```bash
-docker compose up --build
+cd ~/fin_agent/
+docker compose run --build --rm finance-agent
 ```
 
 Агент ответит на вопрос из `QUESTION` (по умолчанию — «Сколько я потрачу в ближайшие 30 дней? Покажи итог в рублях.») и напечатает полный трейс в консоль.
 
-Другой вопрос без правки `.env`:
+Другой вопрос без правки `.env` прописываем в `QUESTION`:
 
 ```bash
-QUESTION="Какая категория обходится мне дороже всего?" docker compose up
+QUESTION="Какая категория обходится мне дороже всего?" docker compose run --build --rm finance-agent
 ```
 
 ### Интерактивный режим (REPL)
 
 ```bash
-docker compose run --rm agent python -m app.main --interactive
+docker compose run --rm finance-agent python -m app.main -i
 ```
 
 ### Тесты
 
 ```bash
-docker compose run --rm agent python -m pytest tests/ -v
+docker compose run --rm finance-agent python -m pytest tests/ -v
 ```
 
 Локально без Docker: `pip install -r requirements.txt && python -m pytest tests/ -v && python -m app.main -q "..."`.
